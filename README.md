@@ -39,7 +39,7 @@ Next.js · React · TypeScript · Tailwind CSS · Laravel · MySQL · Leaflet
 
 ## Need custom software for your business?
 
-**AwiiDev** builds business software, websites and apps, from Algiers.
+**AwiiDev** builds business software, websites, mobile apps and Web3 projects.
 
 - Website: [awiidev.site](https://awiidev.site)
 - WhatsApp: [+213 660 90 51 35](https://wa.me/213660905135?text=Hello%20AwiiDev%2C%20I%20saw%20Maydi%20EXP%20and%20I%20would%20like%20custom%20software.)
