@@ -1,49 +1,49 @@
 # Maydi EXP
 
-**La tour de contrôle des expéditeurs.** Application web développée par **AwiiDev** pour les vendeurs en ligne et les
-sociétés d'expédition en Algérie. Elle relie les comptes transporteur (EcoTrack aujourd'hui) à un seul écran, relu chaque
-heure : chaque colis est classé, chaque dinar est rapproché, et chaque retard se voit avant qu'il ne coûte.
+**The control tower for shippers.** A web application built by **AwiiDev** for online sellers and
+shipping companies in Algeria. It connects carrier accounts (EcoTrack for now) to a single screen, refreshed every
+hour: every parcel is sorted, every dinar is reconciled, and every delay shows up before it costs money.
 
-**Voir le projet en ligne : [exp.maydi.pro](https://exp.maydi.pro/)**
+**See the project online: [exp.maydi.pro](https://exp.maydi.pro/)**
 
-![La page de présentation de Maydi EXP](screenshots/01-vitrine.webp)
+![The Maydi EXP landing page](screenshots/01-vitrine.webp)
 
-> Ce dépôt présente le projet en images. Le code source n'est pas publié.
+> This repository presents the project with screenshots. The source code is not published.
 
-## Ce que fait l'application
+## What the application does
 
-- **Tableau de bord** : colis livrés, retournés et perdus, taux de livraison, et ce qui demande un geste maintenant.
-- **Le parcours de chaque colis** : en route, arrivé, chez le livreur, livré, encaissé, versement prêt, versé. L'argent est suivi jusqu'au virement.
-- **Les wilayas et les échecs** : la part livrée par wilaya, et les motifs d'échec regroupés par sens (« nrp », « ne répond pas » et « لا يرد » comptent ensemble).
-- **Les livreurs** : colis, taux de livraison, passages par colis, et les heures où ils passent chez les clients.
-- **Alertes** : statut inchangé depuis 24 h, colis en station sans passage, report dépassé, colis perdus selon le délai de la zone.
-- **Ma journée, réclamations, retours, bordereau de remise, scanner à la caméra, équipe et accès.**
-- **Un assistant IA** qui lit les faits du panneau et cite sa preuve pour chaque affirmation.
-- **Français et arabe**, thème clair et sombre, et un panneau qui tient sur un téléphone.
+- **Dashboard**: delivered, returned and lost parcels, delivery rate, and what needs action right now.
+- **The journey of each parcel**: in transit, arrived, with the courier, delivered, cash collected, payout ready, paid out. Money is tracked all the way to the bank transfer.
+- **Wilayas and failures**: the delivered share per wilaya, and failure reasons grouped by meaning ("nrp", "ne répond pas" and "لا يرد" count together).
+- **Couriers**: parcels, delivery rate, attempts per parcel, and the hours they visit customers.
+- **Alerts**: status unchanged for 24 h, parcels at the station with no attempt, overdue postponements, parcels lost according to the zone's delivery time.
+- **My day, claims, returns, handover slips, camera scanner, team and access control.**
+- **An AI assistant** that reads the facts on the panel and cites its evidence for every statement.
+- **French and Arabic**, light and dark themes, and a panel that fits on a phone.
 
-## Captures
+## Screenshots
 
-![Le tableau de bord](screenshots/02-tableau.webp)
+![The dashboard](screenshots/02-tableau.webp)
 
-![Le parcours des colis, les wilayas et les motifs d'échec](screenshots/03-parcours.webp)
+![Parcel journey, wilayas and failure reasons](screenshots/03-parcours.webp)
 
-| Connexion | Mobile |
+| Sign-in | Mobile |
 |---|---|
-| ![Page de connexion](screenshots/04-connexion.webp) | ![Tableau de bord sur mobile](screenshots/05-mobile.webp) |
+| ![Sign-in page](screenshots/04-connexion.webp) | ![Dashboard on mobile](screenshots/05-mobile.webp) |
 
-Les captures du panneau montrent un compte de démonstration avec des données fictives.
+The panel screenshots show a demo account with fictitious data.
 
 ## Technologies
 
 Next.js · React · TypeScript · Tailwind CSS · Laravel · MySQL · Leaflet
 
-## Un logiciel sur mesure pour votre entreprise ?
+## Need custom software for your business?
 
-**AwiiDev** conçoit des logiciels métier, des sites et des applications, depuis Alger.
+**AwiiDev** builds business software, websites and apps, from Algiers.
 
-- Site : [awiidev.site](https://awiidev.site)
-- WhatsApp : [+213 660 90 51 35](https://wa.me/213660905135?text=Bonjour%20AwiiDev%2C%20j%27ai%20vu%20Maydi%20EXP%20et%20je%20souhaite%20un%20logiciel%20sur%20mesure.)
-- Facebook : [facebook.com/awiidev](https://facebook.com/awiidev)
-- GitHub : [github.com/AwiiDev](https://github.com/AwiiDev)
+- Website: [awiidev.site](https://awiidev.site)
+- WhatsApp: [+213 660 90 51 35](https://wa.me/213660905135?text=Hello%20AwiiDev%2C%20I%20saw%20Maydi%20EXP%20and%20I%20would%20like%20custom%20software.)
+- Facebook: [facebook.com/awiidev](https://facebook.com/awiidev)
+- GitHub: [github.com/AwiiDev](https://github.com/AwiiDev)
 
-© AwiiDev. Tous droits réservés.
+© AwiiDev. All rights reserved.
